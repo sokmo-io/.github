@@ -1,7 +1,7 @@
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="sokmo-logo-white.svg">
-    <img src="sokmo-logo.svg" alt="Sokmo" width="211" height="48">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sokmo-io/.github/main/profile/sokmo-logo-white.svg">
+    <img src="https://raw.githubusercontent.com/sokmo-io/.github/main/profile/sokmo-logo.svg" alt="Sokmo" width="211" height="48">
   </picture>
 </p>
 
