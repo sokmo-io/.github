@@ -19,5 +19,3 @@
 | [Security](https://github.com/sokmo-io/sokmo/security/policy) | Report a vulnerability privately |
 
 Sokmo is in active development and not ready for production yet; the first public release is v0.2. Website: [sokmo.io](https://sokmo.io).
-
-*Sokmo* means "always" in the Kelantan dialect of Malay, as in *always up*.
