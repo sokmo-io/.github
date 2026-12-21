@@ -1,18 +1,9 @@
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sokmo-io/.github/main/profile/sokmo-logo-white.svg">
-    <img src="https://raw.githubusercontent.com/sokmo-io/.github/main/profile/sokmo-logo.svg" alt="Sokmo" width="211" height="48">
-  </picture>
-</p>
-
-**An open-source, self-hosted server panel for Laravel apps.**
-
-Sokmo deploys your apps to your own servers, checks each release once it is live, and rolls back by itself when the check fails.
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sokmo-io/sokmo/main/docs/images/overview-dark.png">
-  <img src="https://raw.githubusercontent.com/sokmo-io/sokmo/main/docs/images/overview-light.png" alt="The Sokmo overview: site health, deploys, servers and the diary" width="820">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sokmo-io/sokmo/main/docs/images/banner-dark.png">
+  <img src="https://raw.githubusercontent.com/sokmo-io/sokmo/main/docs/images/banner-light.png" alt="Sokmo: the fleet overview on a desktop and a site page on a phone" width="820">
 </picture>
+
+**An open-source, self-hosted server panel for Laravel apps**, with health-checked deploys and rollbacks that happen by themselves.
 
 - **Built for Laravel.** Laravel for Rust and Laravel for Go today, Laravel PHP next.
 - **Your own servers, no Docker.** A DigitalOcean droplet, a Hetzner or AWS server, or any Ubuntu 24.04 or 26.04 LTS VPS, set up with Caddy, systemd and PostgreSQL.
