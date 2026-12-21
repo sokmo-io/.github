@@ -1,0 +1,18 @@
+## What changed
+
+<!-- What this pull request does, and why. Link the issue or discussion. -->
+
+## How I tested it
+
+<!-- Tests added or run; for server changes, the Ubuntu release you tried it on. -->
+
+- [ ] `cargo fmt --all --check`, `cargo clippy --workspace --all-targets -- -D warnings` and `cargo test --workspace`
+- [ ] `npm run types:check`, `npm run check` and `npx vp test run`
+
+## Screenshots
+
+<!-- For UI changes: phone and desktop, light and dark. -->
+
+## Security notes
+
+<!-- Does this change what the panel or the agent can do on a server, what is stored, or who can see what? Say how it stays safe. Write "none" if it does not. -->

@@ -1,0 +1,60 @@
+name: Bug report
+description: Something in Sokmo does not work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Security problems go through private reporting, not here:
+        https://github.com/sokmo-io/sokmo/security/policy
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Add a server on …
+        2. Create a site …
+        3. Deploy …
+    validations:
+      required: true
+  - type: input
+    id: panel
+    attributes:
+      label: Panel version or commit
+      placeholder: Settings → About, or the commit you run
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent version
+      description: Output of `sudo sokmo-agent version` on the server, if a server is involved.
+  - type: dropdown
+    id: ubuntu
+    attributes:
+      label: Server OS
+      options:
+        - Ubuntu 24.04 LTS
+        - Ubuntu 26.04 LTS
+        - Not about a server
+  - type: dropdown
+    id: runtime
+    attributes:
+      label: App runtime
+      options:
+        - Laravel for Rust
+        - Laravel for Go
+        - Not about a site
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Deploy log lines, the browser console or the panel log. Remove secrets, tokens and private addresses first.
+      render: shell
