@@ -55,6 +55,15 @@ CI runs all of these; please run them before you open a pull request:
 | Frontend tests | `npx vp test run` |
 | Server scripts | `shellcheck ops/**/*.sh` |
 
+## Issues, changelog and releases
+
+- Every change starts from an issue with a milestone (`v0.1`, `v0.2`, …) and an `area:` label. It is tracked on
+  the [roadmap board](https://github.com/orgs/sokmo-io/projects/2).
+- Reference the issue in commits and pull requests: `Refs #12` while working, `Closes #12` when it is done.
+- Add user-visible changes to `## [Unreleased]` in `CHANGELOG.md`, in plain words.
+- A new `sokmo-agent` version needs its own entry under `## sokmo-agent` (CI checks this) and a GitHub release
+  on its `agent-vX.Y.Z` tag. Panel releases are tagged `vX.Y.Z`, with notes taken from the changelog.
+
 ## Commits and pull requests
 
 - Commit titles are short and typed: `feat: …`, `fix: …`, `docs: …`, `refactor: …`, `test: …`. Add a body
