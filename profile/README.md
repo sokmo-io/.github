@@ -5,24 +5,17 @@
   </picture>
 </a>
 
-**An open-source, self-hosted server panel for Laravel apps in PHP, Rust and Go**, with health-checked deploys and rollbacks that happen by themselves.
+Sokmo is a self-hosted server panel for Laravel applications. It sets up Ubuntu servers, deploys applications from GitHub and monitors their health.
 
-- **Built for Laravel.** Laravel PHP, Laravel for Rust and Laravel for Go: builds, migrations, queue workers, the scheduler and the `/up` health check.
-- **Your own servers, no Docker.** Any x86-64 server on Ubuntu 24.04 or 26.04 LTS, from DigitalOcean, Hetzner, AWS or your own hardware, set up with Caddy or Nginx, systemd and PostgreSQL.
-- **Deploys that check themselves.** Push to GitHub, the release is built and verified, `/up` is checked, and a failing release is rolled back on its own.
-- **Backups you can trust.** Encrypted, in your own storage, restored from the panel, and tested every week.
-- **Secure by default.** Each site runs as its own Unix user, servers are locked down during setup, and the panel acts only through a small, signed agent.
-- **Ready for coding agents.** Claude Code, Codex and others connect over MCP with a browser sign-in. Every call is recorded in the Diary.
-
-**[Get started](https://sokmo.io/get-started/)** · [Documentation](https://sokmo.io/docs/) · [Roadmap](https://github.com/orgs/sokmo-io/projects/2) · [Changelog](https://github.com/sokmo-io/sokmo/blob/main/CHANGELOG.md) · [Discussions](https://github.com/sokmo-io/sokmo/discussions)
-
-| Repository | What it holds |
+| Repository | Description |
 |---|---|
-| [**sokmo**](https://github.com/sokmo-io/sokmo) | The panel, the deploy engine, the MCP server and the server agent |
-| [**pitu**](https://github.com/sokmo-io/pitu) | Pitu by Sokmo, our own web server in Rust, in early development: [pitu.sokmo.io](https://pitu.sokmo.io) |
-| [**website**](https://github.com/sokmo-io/website) | [sokmo.io](https://sokmo.io) and its documentation |
-| [**apt**](https://github.com/sokmo-io/apt) | The signed package repository behind [apt.sokmo.io](https://apt.sokmo.io) |
+| [sokmo](https://github.com/sokmo-io/sokmo) | Server panel and server agent |
+| [pitu](https://github.com/sokmo-io/pitu) | Experimental web server and reverse proxy in Rust, developed for Sokmo |
+| [website](https://github.com/sokmo-io/website) | Source code of [sokmo.io](https://sokmo.io) and the user guide |
+| [apt](https://github.com/sokmo-io/apt) | Signed Ubuntu packages for the server agent, published at [apt.sokmo.io](https://apt.sokmo.io) |
 
-**Status:** in development and not ready for production. v0.2 is the first public release; Laravel PHP, Nginx and restoring a backup arrive with it. Sokmo Cloud, the same panel hosted for you, is coming later.
+Sokmo and Pitu are under development and are not ready for production. The first public release of Sokmo will be v0.2.
 
-[Contributing](https://github.com/sokmo-io/.github/blob/main/CONTRIBUTING.md) · [Code of conduct](https://github.com/sokmo-io/.github/blob/main/CODE_OF_CONDUCT.md) · [Security policy](https://github.com/sokmo-io/sokmo/security/policy) · MIT licence
+[Documentation](https://sokmo.io/docs/) · [Roadmap](https://github.com/orgs/sokmo-io/projects/2) · [Discussions](https://github.com/sokmo-io/sokmo/discussions) · [Contributing](https://github.com/sokmo-io/.github/blob/main/CONTRIBUTING.md)
+
+Sokmo and Pitu are released under the MIT licence. Report a vulnerability privately in [Sokmo](https://github.com/sokmo-io/sokmo/security/advisories/new) or [Pitu](https://github.com/sokmo-io/pitu/security/advisories/new).
