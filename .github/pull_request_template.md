@@ -9,6 +9,10 @@
 - [ ] `cargo fmt --all --check`, `cargo clippy --workspace --all-targets -- -D warnings` and `cargo test --workspace`
 - [ ] `npm run types:check`, `npm run check` and `npx vp test run`
 
+## Structure
+
+<!-- Which part of the app decides what is new here, and is that the only place? A new component stays under 300 lines, a Rust function under 100. See "Principles" in AGENTS.md. -->
+
 ## Screenshots
 
 <!-- For UI changes: phone and desktop, light and dark. -->
