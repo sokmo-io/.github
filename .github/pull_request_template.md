@@ -11,7 +11,7 @@
 
 ## Structure
 
-<!-- Which part of the app decides what is new here, and is that the only place? A new component stays under 300 lines, a Rust function under 100. See "Principles" in AGENTS.md. -->
+<!-- Which part of the app decides what is new here, and is that the only place? A new component stays under 300 lines, a Rust function under 100. See "Code practice" in AGENTS.md. -->
 
 ## Screenshots
 
