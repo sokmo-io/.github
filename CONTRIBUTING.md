@@ -3,6 +3,22 @@
 Thank you for helping. Sokmo manages real servers as root, so we care about two things above all: changes
 that are safe, and changes that are tested.
 
+This guide holds for every Sokmo repository. `AGENTS.md` in a repository adds its commands and what is special
+there. It is written for coding agents too, and you answer for a change that a tool wrote as for your own.
+
+## What a pull request needs
+
+A pull request is merged when all of this is true. Otherwise it goes back with the point that is missing.
+
+1. It belongs to an issue, and it has one topic.
+2. It follows the [code practice](#code-practice) below, and it looks like the code around it.
+3. It has tests for what it changes. A repair has a test that fails without it.
+4. Every check of CI passes. No limit is raised, and no test or check is turned off to get there.
+5. The template is filled in, with pictures for a changed screen and a note on security.
+6. A maintainer has reviewed it.
+
+For a large change, agree on the approach in the issue before you write code.
+
 ## Before you start
 
 - **Bugs:** open an issue with the bug template. Include the panel commit, `sokmo-agent version`, the Ubuntu
@@ -66,19 +82,46 @@ The same in every Sokmo repository. SOLID, DRY, KISS and clean code, as far as t
 - A second reader reviews the change before the merge. Each finding is checked in the code before it is repaired or refused.
 - The documentation and the changelog change together with the code.
 
+**What is tested**
+
+- Tests check what the program does for the person or program that uses it, not how it is built inside.
+- Input from outside is tested with wrong, very large and hostile values. It never causes a crash or a wait without end.
+- A test does not depend on the clock, on the order of tests or on another service. One that fails now and then is a bug with its own issue.
+- No test is removed, skipped or loosened to get a change through. When behaviour goes away, its test goes with it, and the pull request says so.
+
+**What stays safe**
+
+- No password, key, token, customer data, private project or real server address in code, tests, pictures, issues or logs. Examples use `example.com` and the addresses reserved for documentation.
+- Every action checks on the server who may do it. Hiding a button is not a check.
+- Input never becomes part of a command, a query, a path or a page without the safe way that the framework or the language offers.
+- A change gives no program more rights than it needs. A weakness is reported privately, never in an issue.
+- A step that can stop in the middle can run again without harm. What cannot be undone is asked first and says what will be lost.
+- A new dependency needs a reason in the pull request, a licence that fits MIT, and care from its owners. A few lines of our own are often better.
+
+**What people see**
+
+- Every screen has the same look and uses the shared components. It works on a phone and a desktop, with the keyboard, in light and dark, and with long names and long lists.
+- A message says what happened, then one thing to do.
+- Text is plain, exact and true today. A number names its measure and can be checked.
+
 ## Check it
 
-CI runs all of these; please run them before you open a pull request:
+CI runs these in the panel's repository; please run them before you open a pull request. The other repositories
+list theirs in `AGENTS.md`.
 
 | Check | Command |
 |---|---|
 | Rust format | `cargo fmt --all --check` |
-| Rust lint | `cargo clippy --workspace --all-targets -- -D warnings` |
-| Rust tests | `cargo test --workspace` (needs PostgreSQL) |
+| Rust lint | `cargo clippy --workspace --all-targets --locked -- -D warnings` |
+| Rust tests | `cargo test --workspace --locked` (needs PostgreSQL) |
 | Frontend types | `npm run types:check` |
 | Frontend lint and format | `npm run check` |
+| Nothing large grows | `node scripts/check-size.mjs` |
 | Frontend tests | `npx vp test run` |
-| Server scripts | `shellcheck ops/**/*.sh` |
+| Frontend build | `npm run build` |
+
+CI also tests the installer, the restore of a backup and the server scripts. Run the script in `scripts/` that
+belongs to what you change.
 
 ## Issues, changelog and releases
 
@@ -91,7 +134,7 @@ CI runs all of these; please run them before you open a pull request:
 
 ## Commits and pull requests
 
-- Commit titles are short and typed: `feat: …`, `fix: …`, `docs: …`, `refactor: …`, `test: …`. Add a body
+- A commit title is short and says what changes, such as `Let one failure hold up nothing else`. Add a body
   that says *why* when it is not obvious.
 - One topic per pull request. Fill in the template: what changed, how you tested it, screenshots for UI,
   and any security notes.
