@@ -1,7 +1,7 @@
 <a href="https://sokmo.io">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sokmo-io/sokmo/main/docs/images/banner-dark.png">
-    <img src="https://raw.githubusercontent.com/sokmo-io/sokmo/main/docs/images/banner-light.png" alt="Sokmo: a site with its health, uptime and last deploy on a desktop, and the site list on a phone" width="820">
+    <img src="https://raw.githubusercontent.com/sokmo-io/sokmo/main/docs/images/banner-light.png" alt="Sokmo: your servers, your apps, one panel. Deploy Laravel apps in PHP, Rust and Go. Free and open source." width="820">
   </picture>
 </a>
 
