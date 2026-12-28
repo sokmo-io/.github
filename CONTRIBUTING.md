@@ -30,7 +30,7 @@ For a large change, agree on the approach in the issue before you write code.
 
 ## Set up
 
-Requirements: Rust (stable), Node.js with npm, and PostgreSQL.
+Requirements: Rust 1.99 or later, Node.js 24.11 (or 26 and later) with npm, and PostgreSQL.
 
 ```shell
 git clone https://github.com/sokmo-io/sokmo.git
@@ -40,7 +40,7 @@ npm install
 cargo run -- key:generate
 cargo run -- migrate
 cargo run -- db:seed          # optional demo data
-npm run dev                   # server, queue worker and Vite
+npm run dev                   # server, queue workers and Vite
 ```
 
 The panel is built with [Laravel for Rust](https://github.com/laravel/rust-framework) and Inertia React.

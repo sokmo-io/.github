@@ -11,7 +11,9 @@ Sokmo is a self-hosted server panel for Laravel applications. It sets up Ubuntu 
 |---|---|
 | [sokmo](https://github.com/sokmo-io/sokmo) | Server panel and server agent |
 | [pitu](https://github.com/sokmo-io/pitu) | Experimental web server and reverse proxy in Rust, developed for Sokmo |
+| [laravel-example](https://github.com/sokmo-io/laravel-example) | A small Laravel app to deploy first |
 | [website](https://github.com/sokmo-io/website) | Source code of [sokmo.io](https://sokmo.io) and the user guide |
+| [pitu-web](https://github.com/sokmo-io/pitu-web) | Source code of [pitu.sokmo.io](https://pitu.sokmo.io) |
 | [apt](https://github.com/sokmo-io/apt) | Signed Ubuntu packages for the server agent, published at [apt.sokmo.io](https://apt.sokmo.io) |
 
 Sokmo and Pitu are under development and are not ready for production. The first public release of Sokmo will be v0.2.
