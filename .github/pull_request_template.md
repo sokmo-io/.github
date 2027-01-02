@@ -7,9 +7,13 @@
 <!-- Tests added or run; for server changes, the Ubuntu release you tried it on. -->
 
 - [ ] `cargo fmt --all --check`, `cargo clippy --workspace --all-targets -- -D warnings` and `cargo test --workspace`
-- [ ] `npm run types:check`, `npm run check`, `node scripts/check-size.mjs` and `npx vp test run`
+- [ ] `npm run types:check`, `npm run check`, `node scripts/check-size.mjs`, `node scripts/check-docs.mjs` and `npx vp test run`
 - [ ] A repair has a test that fails without it
 - [ ] In another repository than the panel: every check in its `AGENTS.md`
+
+## Documentation
+
+<!-- Which pages did you change? WORKFLOW.md lists what belongs to which change. Write "none" when nobody would notice. -->
 
 ## Structure
 

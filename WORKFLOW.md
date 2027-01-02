@@ -61,8 +61,25 @@ pull request of its own that changes no behaviour.
   second person at the same moment.
 - Ask what happens when it stops in the middle, runs twice, or gets no answer.
 - Write the test together with the change. Run it once **without** the repair and see it fail.
-- Change the documentation in the same pull request. What a user notices also gets an entry under `## [Unreleased]`
-  in `CHANGELOG.md`, where there is one. Tests and moved code get none.
+- Change the documentation in the same pull request, as the table below says.
+
+### Documentation
+
+| When this changes | Change this too |
+|---|---|
+| Something a user notices | An entry under `## [Unreleased]` in `CHANGELOG.md`, where there is one. Tests and moved code get none |
+| How a part works | Its page in `docs/`, and `docs/architecture.md` |
+| A choice that others have to follow | A new entry in `docs/decisions/`. Name it in the entry that it replaces |
+| What can be installed, where it runs, or a limit | `README.md` |
+| A connection to the outside, stored data, or who may do what | `docs/connections.md`, `docs/data.md` or `docs/trust.md`, and the policies on the website |
+| A command or a check | `AGENTS.md`, and the contributing guide when it concerns every repository |
+| A step that is finished, added or moved to another version | `docs/roadmap.md` |
+
+Not every repository has all of these files.
+
+Search the documentation for the old behaviour, its name and its version before you commit: one fact often stands in
+several places. Check each sentence against the code, and remove what nobody needs. Everything in the repository is
+public, so drafts, private notes and comparisons with other products stay out of it.
 
 ## 5. Prove
 
@@ -121,7 +138,8 @@ Two open pull requests with a changelog entry get in each other's way, so merge 
 1. Watch the run on `main` until it ends. A newer merge can cancel it; then watch that one. A red `main` comes before
    any other work.
 2. Tick the boxes in the issue that are really done. Close it when none is left, and say what you left on purpose.
-3. A release is a step of its own, and a maintainer decides about it.
+3. A release is a step of its own, and a maintainer decides about it. Before each candidate and each release, somebody
+   reads the README, the roadmap, the trust page and the policies again, and repairs what is no longer true.
 
 ## When to stop and ask
 
