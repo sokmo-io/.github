@@ -6,8 +6,6 @@ that are safe, and changes that are tested.
 This guide holds for every Sokmo repository. `AGENTS.md` in a repository adds its commands and what is special
 there. It is written for coding agents too, and you answer for a change that a tool wrote as for your own.
 
-[How a change gets into main](WORKFLOW.md) has the steps in their order, from the issue to the merge.
-
 ## What a pull request needs
 
 A pull request is merged when all of this is true. Otherwise it goes back with the point that is missing.
@@ -77,6 +75,7 @@ The same in every Sokmo repository. SOLID, DRY, KISS and clean code, as far as t
 
 **How code is changed**
 
+- The steps and their order, from the issue to the merge, are in [How a change gets into main](https://github.com/sokmo-io/.github/blob/main/WORKFLOW.md).
 - Every change belongs to an issue, and a pull request has one topic. A bug gets its issue before its repair.
 - A repair comes with a test that fails without it.
 - Before you add to a part that is already large, split it first, in a change of its own. Split by responsibility, never to get under a number.
