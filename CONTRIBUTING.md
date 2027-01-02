@@ -3,7 +3,10 @@
 Thank you for helping. Sokmo manages real servers as root, so we care about two things above all: changes
 that are safe, and changes that are tested.
 
-This guide holds for every Sokmo repository. `AGENTS.md` in a repository adds its commands and what is special
+This guide says what a change must be like, in every Sokmo repository. [The workflow](WORKFLOW.md) shows the steps in
+their order, from the issue to the merge.
+
+`AGENTS.md` in a repository adds its commands and what is special
 there. It is written for coding agents too, and you answer for a change that a tool wrote as for your own.
 
 ## What a pull request needs
@@ -128,6 +131,8 @@ list theirs in `AGENTS.md`.
 | Frontend types | `npm run types:check` |
 | Frontend lint and format | `npm run check` |
 | Nothing large grows | `node scripts/check-size.mjs` |
+| No function gets more complicated | `node scripts/check-ways.mjs pages` and `node scripts/check-ways.mjs rust` |
+| The documentation fits the repository | `node scripts/check-docs.mjs` |
 | Frontend tests | `npx vp test run` |
 | Frontend build | `npm run build` |
 
@@ -136,7 +141,7 @@ belongs to what you change.
 
 ## Issues, changelog and releases
 
-- Every change starts from an issue with a milestone (`v0.1`, `v0.2`, …) and an `area:` label. It is tracked on
+- Every change starts from an issue with a milestone, such as `v0.3`, and an `area:` label. It is tracked on
   the [roadmap board](https://github.com/orgs/sokmo-io/projects/2).
 - Reference the issue in commits and pull requests: `Refs #12` while working, `Closes #12` when it is done.
 - Add user-visible changes to `## [Unreleased]` in `CHANGELOG.md`, in plain words.
